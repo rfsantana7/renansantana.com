@@ -1,6 +1,13 @@
 # renansantana.com
 
-Site pessoal de Renan Ferreira Santana, engenheiro civil. Página única em `index.html`.
+Site pessoal de Renan Ferreira Santana, engenheiro civil.
 
-- Foto: envie um arquivo `foto.jpg` para a raiz do repositório.
-- Números e projetos: edite os blocos `numeros` e `projetos` no fim do `index.html`.
+## Como atualizar
+
+Tudo que muda fica no bloco "Conteúdo editável" do script em `index.html`:
+
+- `fotoAbertura`: caminho da foto da abertura (ex.: `img/abertura.jpg`). Vazio mostra a ilustração.
+- `projetos`: uma entrada por obra, com `titulo`, `local`, `tipo`, `feito` e `foto`.
+- `servicos`, `etapas` e `facts`: textos das seções.
+
+Foto de perfil: salve como `foto.jpg` na raiz.
