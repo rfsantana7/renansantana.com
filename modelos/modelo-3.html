@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renan Santana | Modelo 3</title>
+<meta name="claude:search" content="Modelo de site pessoal de engenheiro civil desenhado como uma prancha de projeto, com moldura, coordenadas nas bordas e carimbo com nome e registro profissional. A abertura mostra uma planta baixa com rota de fuga, extintores e hidrante em laranja. Cada seção é uma folha numerada, com legenda de serviços e quadro de projetos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f1ec,#151514);--paper:light-dark(#fbfaf7,#1c1c1a);--ink:light-dark(#141414,#efede8);--mute:light-dark(#66645e,#a19e97);--line:light-dark(#14141426,#efede826);--or:#e15501}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;padding:clamp(8px,1.6vw,20px)}
+a{color:inherit}
+.sheet{background:var(--paper);border:1px solid var(--ink);position:relative;margin-bottom:clamp(8px,1.6vw,20px);padding:28px}
+.sheet::before{content:"";position:absolute;inset:10px;border:2px solid var(--ink);pointer-events:none}
+.ref{position:absolute;left:10px;right:10px;top:-1px;height:10px;display:grid;grid-template-columns:repeat(8,1fr);font:500 9px/10px Archivo;color:var(--mute);pointer-events:none}
+.ref span{border-left:1px solid var(--line);padding-left:4px}
+.in{position:relative;padding:clamp(20px,3.4vw,48px)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:clamp(28px,4vw,56px);font-size:14px}
+.bar nav{display:flex;gap:20px}.bar nav a{text-decoration:none;color:var(--mute)}.bar nav a:hover{color:var(--ink)}
+.bar b{font:700 14px Archivo;font-stretch:110%;display:flex;align-items:center;gap:10px}
+.bar b i{width:14px;height:14px;background:var(--or)}
+@media(max-width:720px){.bar nav{display:none}}
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:end}
+h1{font:800 clamp(52px,9vw,150px)/.86 Archivo;font-stretch:72%;text-transform:uppercase;letter-spacing:-.01em;margin:0}
+h1 em{font-style:normal;color:var(--or)}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:44ch;margin:26px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border:2px solid var(--ink);text-decoration:none;font:700 14px Archivo;text-transform:uppercase;letter-spacing:.02em}
+.btn.or{background:var(--or);border-color:var(--or);color:#fff}
+.btn:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan{border:1px solid var(--line);background:var(--paper)}
+.plan svg{display:block;width:100%;height:auto}
+.stamp{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--ink);margin-top:clamp(28px,4vw,48px);font-size:14px}
+.stamp div{padding:10px 14px;border-left:1px solid var(--ink)}.stamp div:first-child{border-left:0}
+.stamp small{display:block;font:500 11px Archivo;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.stamp strong{font:600 15px Archivo}
+.stamp .o{background:var(--or);color:#fff}.stamp .o small{color:#ffffffcc}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.stamp{grid-template-columns:1fr 1fr}.stamp div:nth-child(3){border-left:0}.stamp div:nth-child(n+3){border-top:1px solid var(--ink)}}
+.fh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:clamp(28px,4vw,48px)}
+.fh h2{font:800 clamp(34px,5vw,72px)/.9 Archivo;font-stretch:72%;text-transform:uppercase;margin:0}
+.fh span{font:600 13px Archivo;color:var(--mute);white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.two p{font-size:clamp(17px,1.5vw,19px);margin:0 0 16px}
+dl{margin:0;border-top:1px solid var(--ink)}
+dl div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{font:500 12px Archivo;text-transform:uppercase;color:var(--mute);letter-spacing:.04em;padding-top:3px}dd{margin:0;font:500 16px Archivo}
+@media(max-width:760px){.two{grid-template-columns:1fr}dl div{grid-template-columns:1fr;gap:2px}}
+.leg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--ink)}
+.leg article{padding:24px;border-left:1px solid var(--ink);transition:background .2s}
+.leg article:first-child{border-left:0}
+.leg article:hover{background:color-mix(in srgb,var(--or) 10%,transparent)}
+.leg svg{width:56px;height:56px;margin-bottom:22px}
+.leg small{font:600 12px Archivo;color:var(--or)}
+.leg h3{font:700 22px/1.1 Archivo;font-stretch:85%;text-transform:uppercase;margin:6px 0 10px}
+.leg p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.leg{grid-template-columns:1fr 1fr}.leg article:nth-child(3){border-left:0}.leg article:nth-child(n+3){border-top:1px solid var(--ink)}}
+@media(max-width:520px){.leg{grid-template-columns:1fr}.leg article{border-left:0!important;border-top:1px solid var(--ink)}.leg article:first-child{border-top:0}}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);margin-top:24px;gap:0}
+.flow div{position:relative;padding:18px 24px 18px 0;border-top:3px solid var(--ink)}
+.flow div::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;background:var(--or)}
+.flow b{font:700 15px Archivo;text-transform:uppercase;display:block;margin-top:8px}.flow p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+@media(max-width:640px){.flow{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;border:2px solid var(--ink);font-size:15px}
+th{font:600 12px Archivo;text-transform:uppercase;letter-spacing:.04em;text-align:left;background:var(--ink);color:var(--paper);padding:10px 14px}
+td{padding:16px 14px;border-top:1px solid var(--line)}
+td.n{font:700 15px Archivo;color:var(--or);width:60px}
+td.m{color:var(--mute)}
+.tag{display:inline-block;border:1px solid var(--line);padding:2px 10px;font-size:13px}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+.contact{background:var(--or);color:#fff;border-color:var(--or)}
+.contact::before{border-color:#fff}
+.contact .fh{border-color:#fff}.contact .fh span{color:#ffffffcc}
+.mail{display:block;font:800 clamp(30px,6.4vw,108px)/.95 Archivo;font-stretch:72%;text-transform:uppercase;text-decoration:none;overflow-wrap:anywhere;margin:8px 0 28px}
+.mail:hover{color:var(--ink)}
+.contact .btn{border-color:#fff;color:#fff}.contact .btn:hover{background:#fff;color:var(--or)}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font:600 12px Archivo;text-transform:uppercase;color:var(--mute)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="sheet" id="topo"><div class="ref"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+<div class="in">
+<div class="bar"><b><i></i>Renan Santana</b><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav><a class="btn or" href="#contato">Contato</a></div>
+<div class="hero">
+<div>
+<h1>Renan Ferreira Santana<em>.</em></h1>
+<p class="lede">Engenheiro civil, mestre em Engenharia de Produção e Sistemas. Projetos e aprovações no Corpo de Bombeiros e nas prefeituras, vistorias e laudos técnicos.</p>
+<a class="btn" href="#servicos">Ver serviços</a>
+</div>
+<div class="plan" id="plan"></div>
+</div>
+<div class="stamp">
+<div><small>Profissional</small><strong>Renan Ferreira Santana</strong></div>
+<div><small>Título</small><strong>Engenheiro Civil</strong></div>
+<div><small>Registro</small><strong>CREA 24.052/D-GO</strong></div>
+<div class="o"><small>Folha</small><strong>01 de 04</strong></div>
+</div>
+</div></section>
+
+<section class="sheet" id="sobre"><div class="in">
+<div class="fh"><h2>Sobre</h2><span>Folha 02 de 04</span></div>
+<div class="two">
+<div><p>Sou engenheiro civil e mestre em Engenharia de Produção e Sistemas. Trabalho com projetos e aprovações junto a Corpos de Bombeiros e prefeituras, vistorias técnicas e laudos.</p>
+<p>Tenho experiência em aprovação de projetos nas prefeituras de Goiânia e Aparecida de Goiânia, e em projetos, aprovações e vistorias junto aos Corpos de Bombeiros.</p></div>
+<dl id="dl"></dl>
+</div>
+</div></section>
+
+<section class="sheet" id="servicos"><div class="in">
+<div class="fh"><h2>Serviços</h2><span>Folha 03 de 04 · Legenda</span></div>
+<div class="leg" id="leg"></div>
+<div class="flow" id="flow"></div>
+<h2 style="font:800 clamp(28px,3.6vw,48px)/.9 Archivo;font-stretch:72%;text-transform:uppercase;margin:clamp(56px,7vw,96px) 0 20px" id="projetos">Quadro de projetos</h2>
+<table class="stack"><thead><tr><th>Nº</th><th>Projeto</th><th>Local</th><th>Tipo</th><th>Situação</th></tr></thead><tbody id="tb"></tbody></table>
+<p class="note">Os projetos serão publicados em breve. A planta da abertura é uma ilustração.</p>
+</div></section>
+
+<section class="sheet contact" id="contato"><div class="in">
+<div class="fh"><h2>Contato</h2><span>Folha 04 de 04</span></div>
+<a class="mail" href="mailto:contato@renansantana.com">contato@renansantana.com</a>
+<div class="end"><a class="btn" href="https://www.linkedin.com/in/renanfsantana/" target="_blank" rel="noopener">LinkedIn</a><span>Renan Ferreira Santana, engenheiro civil, CREA 24.052/D-GO</span></div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const C='currentColor',O='#e15501';
+/* planta baixa ilustrativa: paredes, portas, rota de fuga, extintores, hidrante */
+function planta(){
+  let s='<g fill="none" stroke="currentColor">';
+  s+='<path d="M60 60H900V500H60Z" stroke-width="10"/>';
+  s+='<path d="M380 60V300M380 360V500M60 300H200M260 300H520M580 300H900M640 60V240M640 300V500" stroke-width="6"/>';
+  const door=(x,y,r,a)=>`<path d="M${x} ${y}l${r*Math.cos(a)} ${r*Math.sin(a)}" stroke-width="2"/><path d="M${x+r} ${y}A${r} ${r} 0 0 ${a<0?0:1} ${x+r*Math.cos(a)} ${y+r*Math.sin(a)}" stroke-width="1" stroke-dasharray="4 4"/>`;
+  s+=door(200,300,60,-Math.PI/2)+door(520,300,60,Math.PI/2)+door(640,240,60,0.0001);
+  s+='</g>';
+  s+='<rect x="430" y="490" width="100" height="20" fill="var(--paper)"/><path d="M430 500h100" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>';
+  const rooms=[[220,180,'Sala 01','42,0 m²'],[510,180,'Sala 02','36,5 m²'],[770,150,'Escritório','24,0 m²'],[220,410,'Depósito','38,0 m²'],[770,410,'Copa','18,2 m²'],[510,410,'Circulação','']];
+  s+=rooms.map(([x,y,n,a])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Archivo" font-size="17" font-weight="600" fill="currentColor">${n.toUpperCase()}</text>${a?`<text x="${x}" y="${y+22}" text-anchor="middle" font-family="Archivo" font-size="13" fill="currentColor" fill-opacity=".6">${a}</text>`:''}`).join('');
+  s+=`<path d="M770 200V330H480V470" fill="none" stroke="${O}" stroke-width="4" stroke-dasharray="14 9"/><path d="M466 462l14 22 14-22z" fill="${O}"/>`;
+  s+=`<path d="M220 230V330H440" fill="none" stroke="${O}" stroke-width="4" stroke-dasharray="14 9"/>`;
+  const ext=(x,y)=>`<circle cx="${x}" cy="${y}" r="14" fill="${O}"/><path d="M${x} ${y-7}v14M${x-6} ${y-7}h12" stroke="#fff" stroke-width="2.5"/>`;
+  s+=ext(120,120)+ext(600,120)+ext(860,360)+ext(120,460);
+  s+=`<rect x="340" y="320" width="28" height="28" fill="none" stroke="${O}" stroke-width="4"/><path d="M345 334h18" stroke="${O}" stroke-width="4"/>`;
+  s+=`<g fill="${O}"><path d="M480 520h60l10 10-10 10h-60z"/></g><text x="505" y="535" text-anchor="middle" font-family="Archivo" font-size="11" font-weight="700" fill="#fff">SAÍDA</text>`;
+  s+='<g stroke="currentColor" stroke-width="1" fill="none" stroke-opacity=".7"><path d="M60 28H900M60 20v16M380 20v16M640 20v16M900 20v16M930 60V500M922 60h16M922 300h16M922 500h16"/></g>';
+  s+='<g font-family="Archivo" font-size="12" fill="currentColor" fill-opacity=".7" text-anchor="middle"><text x="220" y="22">8,00</text><text x="510" y="22">6,50</text><text x="770" y="22">6,50</text><text x="950" y="185" transform="rotate(90 950 185)">6,00</text><text x="950" y="405" transform="rotate(90 950 405)">5,00</text></g>';
+  s+=`<g font-family="Archivo" font-size="12" fill="currentColor"><circle cx="76" cy="566" r="10" fill="${O}"/><text x="94" y="570">Extintor</text><rect x="170" y="556" width="20" height="20" fill="none" stroke="${O}" stroke-width="3"/><text x="198" y="570">Hidrante</text><path d="M280 566h40" stroke="${O}" stroke-width="4" stroke-dasharray="10 6"/><text x="328" y="570">Rota de fuga</text><text x="900" y="570" text-anchor="end" fill-opacity=".6">Planta ilustrativa · sem escala</text></g>`;
+  return `<svg viewBox="0 0 980 590" role="img" aria-label="Planta baixa ilustrativa com rota de fuga, extintores e hidrante">${s}</svg>`;
+}
+$('plan').innerHTML=planta();
+const ficha=[['Formação','Bacharel em Engenharia Civil'],['Pós-graduação','Mestre em Engenharia de Produção e Sistemas'],['Registro','CREA 24.052/D-GO'],['Atuação','Corpo de Bombeiros, prefeituras, vistorias e laudos']];
+$('dl').innerHTML=ficha.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+const ic={f:`<path d="M28 4c3 12 18 16 18 32a18 18 0 0 1-36 0c0-9 5-13 9-18 1 5 4 9 7 9-1-8 0-15 2-23z" fill="${O}"/>`,p:`<path d="M6 50h44M11 50V24l17-14 17 14v26M23 50V36h10v14" stroke="currentColor" stroke-width="3" fill="none"/><path d="M6 24h44" stroke="${O}" stroke-width="3"/>`,v:`<circle cx="24" cy="24" r="15" stroke="currentColor" stroke-width="3" fill="none"/><path d="M35 35l14 14" stroke="${O}" stroke-width="5"/><path d="M17 24l5 5 9-9" stroke="${O}" stroke-width="3" fill="none"/>`,l:`<path d="M12 4h24l9 9v39H12z" stroke="currentColor" stroke-width="3" fill="none"/><path d="M19 24h19M19 32h19M19 40h12" stroke="${O}" stroke-width="3"/>`};
+const servicos=[['f','Projetos e aprovações no Corpo de Bombeiros','Projetos de segurança contra incêndio e pânico e o acompanhamento do processo até a aprovação.'],['p','Aprovações em prefeituras','Aprovação de projetos e alvarás junto às prefeituras.'],['v','Vistorias','Preparação e acompanhamento de vistorias técnicas.'],['l','Laudos','Laudos técnicos de engenharia.']];
+$('leg').innerHTML=servicos.map(([k,t,d],i)=>`<article><svg viewBox="0 0 56 56">${ic[k]}</svg><small>S-0${i+1}</small><h3>${t}</h3><p>${d}</p></article>`).join('');
+const etapas=[['Levantamento','Visita ao local e análise das exigências.'],['Projeto','Projeto, memoriais e documentos conforme as normas.'],['Aprovação','Protocolo e acompanhamento até o parecer final.']];
+$('flow').innerHTML=etapas.map(([t,d])=>`<div><b>${t}</b><p>${d}</p></div>`).join('');
+$('tb').innerHTML=[1,2,3].map(i=>`<tr><td class="n">0${i}</td><td>Projeto a publicar</td><td class="m">Em breve</td><td class="m">Em breve</td><td><span class="tag">A publicar</span></td></tr>`).join('');
+}
+</script>
+</body>
+</html>

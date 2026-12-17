@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renan Santana | Modelo 2</title>
+<meta name="claude:search" content="Modelo de site pessoal de engenheiro civil em página branca, com o nome em letras minúsculas gigantes ocupando a largura toda. Abaixo, a tela se divide: um painel fixo com desenho de obra de um lado e o conteúdo rolando do outro, com serviços, projetos e contato. Estilo editorial limpo com detalhes em laranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141413);--bg2:light-dark(#f3f2ef,#1c1c1a);--ink:light-dark(#151515,#f1efea);--mute:light-dark(#6b6964,#a29f98);--line:light-dark(#15151520,#f1efea22);--or:#e15501;--sky1:light-dark(#f7f6f3,#1d1d1b);--sky2:light-dark(#e2dfd8,#121211);--draw:light-dark(#2a2926,#d8d5ce)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px clamp(16px,3vw,40px);font-size:14px;border-bottom:1px solid var(--line)}
+.top nav{display:flex;gap:22px}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--or);margin-right:8px}
+@media(max-width:700px){.top nav{display:none}}
+.word{font:600 clamp(60px,15.2vw,280px)/.82 Archivo;font-stretch:88%;letter-spacing:-.06em;margin:0;padding:clamp(24px,4vw,48px) clamp(12px,2vw,28px) clamp(16px,2vw,28px);white-space:nowrap}
+.word span{color:var(--or)}
+.sub{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:0 clamp(16px,3vw,40px) 28px;border-bottom:1px solid var(--ink);font-size:15px}
+.sub b{display:block;font:500 13px Inter;color:var(--mute);margin-bottom:4px}
+@media(max-width:700px){.sub{grid-template-columns:1fr;gap:12px}}
+.split{display:grid;grid-template-columns:1fr 1fr}
+.panel{position:sticky;top:0;height:100svh;border-right:1px solid var(--line);overflow:hidden;background:var(--sky2)}
+.panel svg{width:100%;height:100%}
+.panel .lab{position:absolute;left:20px;bottom:20px;right:20px;display:flex;justify-content:space-between;align-items:end;gap:12px;background:var(--bg);padding:16px 18px;border-left:4px solid var(--or)}
+.panel .lab b{font:300 40px/1 Archivo;color:var(--or)}
+.panel .lab span{font:500 18px Archivo}
+.panel .lab small{display:block;font:400 13px Inter;color:var(--mute)}
+.col{padding:0 clamp(16px,4vw,64px)}
+.blk{padding:clamp(56px,9vw,120px) 0;border-bottom:1px solid var(--line)}
+.blk h2{font:300 clamp(32px,4vw,52px)/1.05 Archivo;letter-spacing:-.025em;margin:0 0 24px}
+.blk>p{font-size:clamp(17px,1.5vw,20px);margin:0 0 18px;max-width:58ch}
+.k{font:500 13px Inter;color:var(--or);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips span{border:1px solid var(--line);padding:8px 14px;font-size:14px}
+.acc details{border-top:1px solid var(--line)}.acc details:last-child{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr 32px;align-items:center;gap:12px;padding:22px 0;min-height:44px;font:400 clamp(20px,2vw,26px)/1.2 Archivo}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary small{font:400 14px Archivo;color:var(--mute)}
+.acc summary i{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;transition:.25s}
+.acc details[open] summary i{background:var(--or);border-color:var(--or);color:#fff;transform:rotate(45deg)}
+.acc summary:focus-visible{outline:2px solid var(--or)}
+.acc details p{margin:0 0 22px 56px;color:var(--mute);max-width:52ch}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.how div{background:var(--bg2);padding:22px}
+.how b{font:300 34px/1 Archivo;color:var(--or)}
+.how h4{font:500 17px Archivo;margin:18px 0 6px}.how p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:600px){.how{grid-template-columns:1fr}}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-top:8px}
+.card{flex:0 0 min(78%,380px);scroll-snap-align:start;border:1px solid var(--line)}
+.card .ph{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,var(--bg2) 0 14px,transparent 14px 28px);display:grid;place-items:center;color:var(--mute);font-size:13px;border-bottom:1px solid var(--line)}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card div.t{padding:16px 18px}
+.card h3{font:400 20px Archivo;margin:0 0 4px}.card p{margin:0;font-size:14px;color:var(--mute)}
+.rbtn{display:flex;gap:8px;margin-top:14px}
+.rbtn button{width:44px;height:44px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font:400 18px Archivo}
+.rbtn button:hover{background:var(--or);border-color:var(--or);color:#fff}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.mail{display:inline-block;font:400 clamp(26px,3.6vw,48px)/1.1 Archivo;letter-spacing:-.02em;text-decoration:none;border-bottom:3px solid var(--or);padding-bottom:6px;overflow-wrap:anywhere}
+.mail:hover{color:var(--or)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);text-decoration:none;font:600 14px Inter}
+.btn.or{background:var(--or);border-color:var(--or);color:#fff}
+footer{padding:28px 0 40px;font-size:13px;color:var(--mute)}
+@media(max-width:860px){.split{grid-template-columns:1fr}.panel{position:relative;height:56svh;border-right:0}.panel .lab{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><span><i class="dot"></i>Engenheiro Civil · CREA 24.052/D-GO</span><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav></header>
+<h1 class="word">renan santana<span>.</span></h1>
+<div class="sub">
+<div><b>Formação</b>Engenheiro Civil, mestre em Engenharia de Produção e Sistemas</div>
+<div><b>Atuação</b>Corpo de Bombeiros, prefeituras, vistorias e laudos</div>
+<div><b>Contato</b><a href="mailto:contato@renansantana.com">contato@renansantana.com</a></div>
+</div>
+<main class="split">
+<aside class="panel"><div id="art"></div><div class="lab"><div><span id="lt">Sobre</span><small>Renan Ferreira Santana</small></div><b id="ln">01</b></div></aside>
+<div class="col">
+<section class="blk" id="sobre" data-n="01" data-t="Sobre">
+<p class="k">01 · Sobre</p>
+<h2>Do projeto à aprovação, com responsabilidade técnica</h2>
+<p>Sou engenheiro civil e mestre em Engenharia de Produção e Sistemas. Trabalho com projetos e aprovações junto a Corpos de Bombeiros e prefeituras, vistorias técnicas e laudos.</p>
+<p>Tenho experiência em aprovação de projetos nas prefeituras de Goiânia e Aparecida de Goiânia, e em projetos, aprovações e vistorias junto aos Corpos de Bombeiros.</p>
+<div class="chips"><span>Bacharel em Engenharia Civil</span><span>Mestre em Engenharia de Produção e Sistemas</span><span>CREA 24.052/D-GO</span></div>
+</section>
+<section class="blk" id="servicos" data-n="02" data-t="Serviços">
+<p class="k">02 · Serviços</p>
+<h2>O que eu faço</h2>
+<div class="acc" id="acc"></div>
+<div class="how" id="how"></div>
+</section>
+<section class="blk" id="projetos" data-n="03" data-t="Projetos">
+<p class="k">03 · Projetos</p>
+<h2>Obras e aprovações</h2>
+<div class="rail" id="rail"></div>
+<div class="rbtn"><button id="pv" aria-label="Anterior">←</button><button id="nx" aria-label="Próximo">→</button></div>
+<p class="note">Os projetos e as fotos serão publicados em breve. O desenho ao lado é uma ilustração.</p>
+</section>
+<section class="blk" id="contato" data-n="04" data-t="Contato">
+<p class="k">04 · Contato</p>
+<h2>Vamos conversar sobre o seu projeto</h2>
+<a class="mail" href="mailto:contato@renansantana.com">contato@renansantana.com</a>
+<div class="links"><a class="btn or" href="mailto:contato@renansantana.com">Enviar e-mail</a><a class="btn" href="https://www.linkedin.com/in/renanfsantana/" target="_blank" rel="noopener">LinkedIn</a></div>
+</section>
+<footer>Renan Ferreira Santana, engenheiro civil, CREA 24.052/D-GO</footer>
+</div>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id);
+/* desenho técnico usado enquanto não há fotos */
+const C='var(--draw)',O='#e15501';
+function obra(seed){
+  let s='';
+  const W=1600,G=780,x0=seed?620:760,cols=6,fl=seed?4:6,dx=100,dy=92;
+  s+=`<defs><linearGradient id="sk${seed}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient><pattern id="gr${seed}" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="${C}" stroke-opacity=".07"/></pattern><pattern id="ht${seed}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="${C}" stroke-opacity=".25"/></pattern></defs>`;
+  s+=`<rect width="${W}" height="900" fill="url(#sk${seed})"/><rect width="${W}" height="900" fill="url(#gr${seed})"/>`;
+  s+=`<circle cx="${seed?380:1180}" cy="230" r="120" fill="${O}" fill-opacity=".10"/>`;
+  s+=`<rect y="${G}" width="${W}" height="${900-G}" fill="url(#ht${seed})"/><path d="M0 ${G}H${W}" stroke="${C}" stroke-width="2"/>`;
+  const xr=x0+(cols-1)*dx;
+  for(let f=0;f<fl;f++){const y=G-(f+1)*dy,done=f<fl-2;
+    for(let c=0;c<cols;c++){const x=x0+c*dx;s+=`<rect x="${x-7}" y="${y+12}" width="14" height="${dy-12}" fill="${done?C:'none'}" fill-opacity=".85" stroke="${C}" stroke-width="1.5"/>`;
+      if(!done&&f==fl-1)for(let r=0;r<3;r++)s+=`<path d="M${x-5+r*5} ${y+12}v-26" stroke="${C}" stroke-width="1.2"/>`;}
+    if(f<fl-1)s+=`<rect x="${x0-30}" y="${y}" width="${xr-x0+60}" height="12" fill="${C}"/>`;
+    if(done){for(let c=0;c<cols-1;c++){const x=x0+c*dx+14;s+=`<rect x="${x}" y="${y+22}" width="${dx-28}" height="${dy-36}" fill="${C}" fill-opacity="${(c+f)%3?'.10':'.22'}"/><path d="M${x+(dx-28)/2} ${y+22}v${dy-36}" stroke="${C}" stroke-opacity=".3"/>`;}
+      s+=`<path d="M${x0-10} ${y+20}H${xr+10}" stroke="${O}" stroke-width="3"/>`;for(let c=0;c<cols*2-1;c++)s+=`<circle cx="${x0+c*dx/2}" cy="${y+26}" r="4" fill="${O}"/>`;}
+  }
+  const top=G-fl*dy;
+  for(let k=0;k<=fl;k++){const y=G-k*dy;s+=`<path d="M${x0-70} ${y}h20" stroke="${C}"/><text x="${x0-78}" y="${y+4}" text-anchor="end" font-family="Archivo" font-size="13" fill="${C}" fill-opacity=".7">+${(k*3.06).toFixed(2).replace('.',',')}</text>`;}
+  s+=`<path d="M${x0-60} ${G}V${top}" stroke="${C}" stroke-opacity=".5"/>`;
+  for(let k=0;k<fl;k++){const y=G-(k+1)*dy;s+=`<path d="M${xr+40} ${y+dy}V${y}M${xr+90} ${y+dy}V${y}M${xr+40} ${y}h50M${xr+40} ${y+dy}l50 -${dy}" stroke="${C}" stroke-opacity=".55" stroke-width="1.4"/>`;}
+  const cx=seed?1240:1420,cy=120;
+  s+=`<g stroke="${C}" stroke-width="2" fill="none"><path d="M${cx-14} ${G}V${cy}M${cx+14} ${G}V${cy}"/>`;
+  for(let y=G;y>cy;y-=28)s+=`<path d="M${cx-14} ${y}L${cx+14} ${y-28}M${cx-14} ${y}h28"/>`;
+  const jl=seed?560:520;
+  s+=`<path d="M${cx-jl} ${cy}H${cx+180}M${cx-jl} ${cy+20}H${cx+180}"/>`;
+  for(let x=cx-jl;x<cx+180;x+=30)s+=`<path d="M${x} ${cy+20}l15 -20l15 20"/>`;
+  s+=`<path d="M${cx} ${cy}l0 -60M${cx} ${cy-60}L${cx-jl+40} ${cy}M${cx} ${cy-60}L${cx+170} ${cy}"/></g>`;
+  s+=`<rect x="${cx+110}" y="${cy+20}" width="60" height="44" fill="${C}"/><rect x="${cx+22}" y="${cy+20}" width="34" height="30" fill="${O}"/>`;
+  const hx=cx-jl+150,hy=top-34;s+=`<path d="M${hx} ${cy+20}V${hy}" stroke="${C}" stroke-width="1.5"/><path d="M${hx-8} ${hy}h16l-3 10h-10z" fill="${O}"/><path d="M${hx} ${hy+10}L${hx-46} ${hy+30}M${hx} ${hy+10}L${hx+46} ${hy+30}" stroke="${C}" stroke-width="1.2"/><rect x="${hx-60}" y="${hy+30}" width="120" height="12" fill="${C}" fill-opacity=".8"/>`;
+  return `<svg viewBox="0 0 ${W} 900" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Ilustração de um prédio em construção com guindaste">${s}</svg>`;
+}
+$('art').innerHTML=obra(0);
+const servicos=[['Projetos e aprovações no Corpo de Bombeiros','Projetos de segurança contra incêndio e pânico e o acompanhamento do processo até a aprovação.'],['Aprovações em prefeituras','Aprovação de projetos e alvarás junto às prefeituras.'],['Vistorias','Preparação e acompanhamento de vistorias técnicas.'],['Laudos','Laudos técnicos de engenharia.']];
+const etapas=[['Levantamento','Visita ao local e análise das exigências.'],['Projeto','Projeto, memoriais e documentos conforme as normas.'],['Aprovação','Protocolo e acompanhamento até o parecer final.']];
+$('acc').innerHTML=servicos.map(([t,d],i)=>`<details${i?'':' open'}><summary><small>0${i+1}</small>${t}<i>+</i></summary><p>${d}</p></details>`).join('');
+$('how').innerHTML=etapas.map(([t,d],i)=>`<div><b>0${i+1}</b><h4>${t}</h4><p>${d}</p></div>`).join('');
+$('rail').innerHTML=[1,2,3].map(i=>`<article class="card"><div class="ph">Foto da obra em breve</div><div class="t"><h3>Projeto a publicar</h3><p>Local e descrição em breve</p></div></article>`).join('');
+const r=$('rail'),step=()=>r.querySelector('.card').offsetWidth+16;
+$('nx').onclick=()=>r.scrollBy({left:step(),behavior:'smooth'});$('pv').onclick=()=>r.scrollBy({left:-step(),behavior:'smooth'});
+r.tabIndex=0;r.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('nx').click();if(e.key==='ArrowLeft')$('pv').click()});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('ln').textContent=e.target.dataset.n;$('lt').textContent=e.target.dataset.t}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.blk').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
